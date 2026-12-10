@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iisc-bangalore-resume-template?ref=github)
 
-![IISc Bangalore Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25759-0c15-725c-b8a4-eec2ba1de066/1796765843182.webp)
+![IISc Bangalore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25759-0c15-725c-b8a4-eec2ba1de066/1796765843182.webp)
 
 [Download the sample PDF](iisc-bangalore-resume-template.pdf)
 
